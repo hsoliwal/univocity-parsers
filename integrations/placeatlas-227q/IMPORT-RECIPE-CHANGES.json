@@ -1,0 +1,52 @@
+[
+  {
+    "after": "5f1c4aa1ad8e6ae086e93c2e861d14ab077a9f37e329477b384da87ab84b83a4",
+    "before": "301c5bef780edf0adb7b762650abdaa1cd69f11b7256e39188732efd700bf6e8",
+    "path": "src/main/java/com/univocity/parsers/common/AbstractParser.java"
+  },
+  {
+    "after": "36ead6761c75a68d9d63389c254e68bd48c77f080fa3d446e12dc7a264325844",
+    "before": "83e248608097754a46ae989c39ed56ebd39ba480c9c9fb0dad6113af3cafc15d",
+    "path": "src/main/java/com/univocity/parsers/common/AbstractWriter.java"
+  },
+  {
+    "after": "5a18e75e4784d279f50db126df8aae70705b678254a5d2dc11b3917be035c51d",
+    "before": "b44a675530df5e0d704eef893726ca611483a4bbeb62c15fd974069e318b2601",
+    "path": "src/main/java/com/univocity/parsers/common/Context.java"
+  },
+  {
+    "after": "f51547a682ad8ac35bbd6f854af8de91151d2a3807693406e0f1a20e690fde30",
+    "before": "c1e15966a61afd5d9713943af4ec838e6519a9ec4a1f9ebe2cfaff96989f5c65",
+    "path": "src/main/java/com/univocity/parsers/common/ContextWrapper.java"
+  },
+  {
+    "after": "d47c2774c3817d68f01cae63d30912956c51373ac1492b2e78f53f013e56c451",
+    "before": "3451159e429dc93142f8586f937ab48be71d6fd0c2515520f58c0cb2bc316f6e",
+    "path": "src/main/java/com/univocity/parsers/common/DefaultContext.java"
+  },
+  {
+    "after": "bc2b7fbc3c9b5c519b7ccf0bb75cd705edc9745540700169a17d724bdf23192a",
+    "before": "b678d4502f0b39c5b54322551c4853ce62e17639d816f9d886497b76094cedb0",
+    "path": "src/main/java/com/univocity/parsers/common/NoopParsingContext.java"
+  },
+  {
+    "after": "d581a52130659ed20d9f51aa33effbafa516e03a44330b35a00ccdd416c5d900",
+    "before": "b99c509756fae46330e03012c3768430a89e6f4cc14e9e9927387a39f01abcf8",
+    "path": "src/main/java/com/univocity/parsers/common/ParsingContextWrapper.java"
+  },
+  {
+    "after": "d898428fda0b11dd71a865d3aa3e577e24d830b1f17c2195db19f5a4b1938e15",
+    "before": "28fae72b1fb610e91d0aa9f2d825b0f2e2b19c476a47b3494991d7919dbfbc8f",
+    "path": "src/main/java/com/univocity/parsers/common/iterators/RecordIterator.java"
+  },
+  {
+    "after": "cadd2cdb7eaa58da1b129286ca5d15f8f86938c5c89b90ab116637861a9475b4",
+    "before": "fba86f7515be3f8cac581fa5f4dadb7da83700b89348ea976ea1f585b824b383",
+    "path": "src/main/java/com/univocity/parsers/fixed/FixedWidthParser.java"
+  },
+  {
+    "after": "539ad12f05039c109d32a4c2e8ab4bc5f233dd9f440154f2ae79ec7c6fced255",
+    "before": "5120cb245678dc8944c5104446509dd06bdc5df8dbf5dba57ab18a780a167e10",
+    "path": "src/main/java/com/univocity/parsers/fixed/Lookup.java"
+  }
+]

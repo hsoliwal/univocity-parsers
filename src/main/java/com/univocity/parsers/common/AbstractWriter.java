@@ -19,6 +19,8 @@ import com.univocity.parsers.common.fields.*;
 import com.univocity.parsers.common.input.*;
 import com.univocity.parsers.common.processor.*;
 import com.univocity.parsers.common.record.*;
+// Modified by PlaceAtlas M3 pass 227Q: explicit type for Java 21 compatibility.
+import com.univocity.parsers.common.record.Record;
 import com.univocity.parsers.fixed.*;
 
 import java.io.*;

@@ -17,6 +17,8 @@ package com.univocity.parsers.fixed;
 
 import com.univocity.parsers.common.*;
 import com.univocity.parsers.common.record.*;
+// Modified by PlaceAtlas M3 pass 227Q: explicit type for Java 21 compatibility.
+import com.univocity.parsers.common.record.Record;
 
 import java.util.*;
 import java.util.Map.*;
